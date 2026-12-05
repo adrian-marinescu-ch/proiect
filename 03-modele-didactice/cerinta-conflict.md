@@ -4,7 +4,7 @@ Exemplu fictiv, pregătit pentru exercițiul de rezolvare a conflictelor.
 
 ## Sarcină de lucru
 
-Formulați un mesaj de feedback care evidențiază o reușită a elevului.
+Formulați un mesaj de feedback care evidențiază o reușită a elevului și îi indică următorul pas.
 
 ## Reflecție
 
