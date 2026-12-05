@@ -1,6 +1,6 @@
 # Ghid de seminar – evaluarea formativă
 
-*Exemplu de ghid pentru formarea psihopedagogică. Nu este pagina oficială a unei discipline sau a universității.*
+TEST UVT
 
 Bine ați venit! În cadrul acestui seminar vom discuta despre formularea feedbackului, astfel încât elevii să înțeleagă ce au realizat și ce pot îmbunătăți.
 
